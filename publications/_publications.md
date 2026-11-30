@@ -2,11 +2,11 @@
      use publications/config.yml to add, hide or correct entries. -->
 
 ::: {.pub-meta}
-51 publications. Updated automatically every week from [ORCID](https://orcid.org/0000-0001-8958-0934), [Google Scholar](https://scholar.google.com/citations?user=CWxKXBcAAAAJ), [OpenAlex](https://openalex.org) and [Crossref](https://www.crossref.org). Last change 2026-11-23.
+52 publications. Updated automatically every week from [ORCID](https://orcid.org/0000-0001-8958-0934), [Google Scholar](https://scholar.google.com/citations?user=CWxKXBcAAAAJ), [OpenAlex](https://openalex.org) and [Crossref](https://www.crossref.org). Last change 2026-11-30.
 :::
 
 ::: {.pub-jump}
-[Journal articles (46)](#articles), [Preprints (5)](#preprints)
+[Journal articles (46)](#articles), [Preprints (6)](#preprints)
 :::
 
 ## Journal articles {#articles}
@@ -92,6 +92,7 @@
 ### 2026 {#preprints-2026 .pub-year}
 
 ::: {.pub-list}
+- Imam, S. H., Kristanto, D., De Castro, D. R., Zimmermann, I. H., **Welzel, J.**, Short, C. A., Gießing, C., & Hildebrandt, A. (2026). *ASTEROID, A validated annotated dataset of analytical decisions in graph Theory–Based fMRI*. bioRxiv. [https://doi.org/10.64898/2026.11.06.764858](https://doi.org/10.64898/2026.11.06.764858){.pub-doi} [Preprint]{.pub-badge .pub-preprint}
 - Neumann, C., Godbersen, L., Schmeer, L., Hauffe, J. M., Helzel, K., Geritz, J., Hermann, G., Stagneth, L., Egerer, L., Fuglsang, L., Buschung, M., Reinke, L., Poick, S., Lieb, W., Franzpötter, K., Ruß, A.-K., Pütz, S., Raquib, S., Schmidbauer, L., … **Welzel, J.** (2026). *Fatigue is associated with stimulus-related theta and alpha power and distinguishes subjective from objective cognition in a post-viral cohort: A cross-sectional study*. Research Square. [https://doi.org/10.21203/rs.3.rs-10753262/v1](https://doi.org/10.21203/rs.3.rs-10753262/v1){.pub-doi} [Preprint]{.pub-badge .pub-preprint}
 - van Leeuwen, A. M., Romijnders, R., **Welzel, J.**, D’Ascanio, I., Stürner, K., Hansen, C., & Maetzler, W. (2026). *Stability-related foot placement control relies more on mediolateral center-of-mass velocity feedback in people with early Multiple Sclerosis*. medRxiv. [https://doi.org/10.64898/2026.08.26.26361464](https://doi.org/10.64898/2026.08.26.26361464){.pub-doi} [Preprint]{.pub-badge .pub-preprint}
 - Shirazi, S. Y., McCloy, D., Oostenveld, R., Boonstra, T., Larson, E., **Welzel, J.**, Gau, R., Markiewicz, C. J., Posella, S., Horschig, J. M., Klotz, T., Gramfort, A., & Delorme, A. (2026). *EMG-BIDS: an extension to the brain imaging data structure for electromyography*. bioRxiv. [https://doi.org/10.64898/2026.07.21.739911](https://doi.org/10.64898/2026.07.21.739911){.pub-doi} [Preprint]{.pub-badge .pub-preprint}
@@ -101,5 +102,5 @@
 ### 2024 {#preprints-2024 .pub-year}
 
 ::: {.pub-list}
-- **Welzel, J.**, Jeung, S., Godbersen, L., & Shirazi, S. Y. (2024). *UNISEP: A unified sensor placement framework for human motion capture and wearables*. arXiv (Cornell University). [https://doi.org/10.48550/arxiv.2412.21159](https://doi.org/10.48550/arxiv.2412.21159){.pub-doi} [Preprint]{.pub-badge .pub-preprint}
+- **Welzel, J.**, Jeung, S., Godbersen, L., & Shirazi, S. Y. (2024). *UNISEP: A unified sensor placement framework for human motion capture and wearables*. arXiv. [https://doi.org/10.48550/arxiv.2412.21159](https://doi.org/10.48550/arxiv.2412.21159){.pub-doi} [Preprint]{.pub-badge .pub-preprint}
 :::
