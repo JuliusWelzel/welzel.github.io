@@ -2,11 +2,11 @@
      use publications/config.yml to add, hide or correct entries. -->
 
 ::: {.pub-meta}
-52 publications. Updated automatically every week from [ORCID](https://orcid.org/0000-0001-8958-0934), [Google Scholar](https://scholar.google.com/citations?user=CWxKXBcAAAAJ), [OpenAlex](https://openalex.org) and [Crossref](https://www.crossref.org). Last change 2026-11-30.
+53 publications. Updated automatically every week from [ORCID](https://orcid.org/0000-0001-8958-0934), [Google Scholar](https://scholar.google.com/citations?user=CWxKXBcAAAAJ), [OpenAlex](https://openalex.org) and [Crossref](https://www.crossref.org). Last change 2026-12-21.
 :::
 
 ::: {.pub-jump}
-[Journal articles (46)](#articles), [Preprints (6)](#preprints)
+[Journal articles (47)](#articles), [Preprints (6)](#preprints)
 :::
 
 ## Journal articles {#articles}
@@ -25,6 +25,7 @@
 - Maetzler, C., Abedinifar, M., Vinod, V., **Welzel, J.**, Schaeffer, E., Yilmaz, R., Hobert, M. A., Hansen, C., Durif, F., Corvol, J.-C., Rascol, O., Behnke, S., Poewe, W., Zeuner, K. E., Ruzicka, E., Ferreira, J. J., Romijnders, R., Berg, D., Devos, D., … Maetzler, W. (2026). Body placement of inertial measurement units differentially affects physical activity assessment accuracy in drug-naïve Parkinson’s disease. *Scientific Reports*, *16*(1), Article 17511. [https://doi.org/10.1038/s41598-026-55099-3](https://doi.org/10.1038/s41598-026-55099-3){.pub-doi}
 - Vinod, V., Papin, L. J., Romijnders, R., Maetzler, W., & **Welzel, J.** (2026). Preprocessing on the go: Practices in Gait‐Related mobile EEG. *Psychophysiology*, *63*(6), Article e70352. [https://doi.org/10.1111/psyp.70352](https://doi.org/10.1111/psyp.70352){.pub-doi} [Preprint](https://doi.org/10.22541/au.176906185.59261482/v1){.pub-badge .pub-preprint-link}
 - Stagneth, L., **Welzel, J.**, Hermann, G., Maetzler, C., Neumann, C., Dahl, L., Schmeer, L., Knacke, H., Kranczioch, C., Graf, S., Müller, A., Geritz, J., & Maetzler, W. (2026). Studying neurocognitive systems for sustained attention in neurogeriatric patients: protocol of the SENSE-AGE study. *Frontiers in Aging Neuroscience*, *18*, Article 1749814. [https://doi.org/10.3389/fnagi.2026.1749814](https://doi.org/10.3389/fnagi.2026.1749814){.pub-doi} [Preprint](https://doi.org/10.31219/osf.io/5ke7s_v1){.pub-badge .pub-preprint-link}
+- Oliver‐Taylor, A., Li, A., Giacomel, A., Truong, D., Moraczewski, D., Nielson, D., Ort, E., Marcantoni, E., Bock, E., DuPré, E., Warmerdam, E., Karaca, E., Earl, E. A., Rockhill, A., Achten, E., Bridgeford, E., Dickie, E. W., Blackwood, E. B., Duff, E. P., … Durnez, J. (2026). The brain imaging data structure (BIDS) specification. *JuSER (Forschungszentrum Jülich)*. [https://juser.fz-juelich.de/record/1069549](https://juser.fz-juelich.de/record/1069549){.pub-doi}
 - Dargvainiene, J., Helmers, A., Naumann, J., Gless, C. A., Möller, B., **Welzel, J.**, Leypoldt, F., Hensler, J., Tesseur, I., Wandinger, K., Deuschl, G., Berg, D., & Paschen, S. (2026). Longitudinal Blood‐Biomarker‐Based assessment of brain injury in patients undergoing deep brain stimulation and magnetic resonance– guided focused ultrasound. *Movement Disorders*, *41*(1), 241–246. [https://doi.org/10.1002/mds.70071](https://doi.org/10.1002/mds.70071){.pub-doi}
 :::
 
