@@ -2,7 +2,7 @@
      use publications/config.yml to add, hide or correct entries. -->
 
 ::: {.pub-meta}
-53 publications. Updated automatically every week from [ORCID](https://orcid.org/0000-0001-8958-0934), [Google Scholar](https://scholar.google.com/citations?user=CWxKXBcAAAAJ), [OpenAlex](https://openalex.org) and [Crossref](https://www.crossref.org). Last change 2026-12-21.
+53 publications. Updated automatically every week from [ORCID](https://orcid.org/0000-0001-8958-0934), [Google Scholar](https://scholar.google.com/citations?user=CWxKXBcAAAAJ), [OpenAlex](https://openalex.org) and [Crossref](https://www.crossref.org). Last change 2026-12-28.
 :::
 
 ::: {.pub-jump}
